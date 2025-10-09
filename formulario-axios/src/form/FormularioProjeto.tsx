@@ -46,7 +46,7 @@ function FormularioProjeto() {
         <div>
             <form onSubmit={handleSubmit}>
                 <div>
-                    <label htmlFor="nome">Nome:</label>
+                    <label htmlFor="nome">Nome: </label>
                     <input 
                         type="text"
                         id="nome"
@@ -56,7 +56,7 @@ function FormularioProjeto() {
                     />
                 </div>
                 <div>
-                    <label htmlFor="link">Link do Projeto:</label>
+                    <label htmlFor="link">Link: </label>
                     <input
                         type="text"
                         id="link"
@@ -66,7 +66,7 @@ function FormularioProjeto() {
                     />
                 </div>
                 <div>
-                    <label htmlFor="turma">Turma:</label>
+                    <label htmlFor="turma">Turma: </label>
                     <input
                         type="text"
                         id="turma"
