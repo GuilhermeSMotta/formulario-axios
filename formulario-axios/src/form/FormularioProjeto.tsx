@@ -34,6 +34,8 @@ function FormularioProjeto() {
             console.log('Resposta do servidor:', response.data);
             
             setNome('');
+            setLink('');
+            setTurma('');
         } catch (error) {
             console.error('Houve um erro ao enviar o formulário:', error);
             alert('Ocorreu um erro ao enviar o projeto. Verifique o console para mais detalhes.');
